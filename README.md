@@ -59,3 +59,6 @@ Namen demonstracije je prikazati osnovne možnosti orodja Terrain, s katerim lah
 Spodnja slika prikazuje končni rezultat izdelane 3D-pokrajine.
 
 <img width="2880" height="1552" alt="Posnetek zaslona 2026-12-24 131438" src="https://github.com/user-attachments/assets/2cc2e0ae-a049-4fee-897a-b2fd264fc536" />
+
+Rezultat iz druge lokacije.
+<img width="2880" height="1514" alt="image" src="https://github.com/user-attachments/assets/523dbbfa-ab88-4007-aefe-0bdef40a823e" />
