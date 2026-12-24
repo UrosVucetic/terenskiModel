@@ -39,3 +39,23 @@ Rezultat je preprosta 3D-pokrajina z različnimi oblikami in teksturami.
 Orodje Terrain v Unityju je uporabno in razmeroma preprosto za uporabo. Omogoča hitro oblikovanje pokrajine brez programiranja. Slabost je, da je za bolj realistično pokrajino potrebno precej prilagajanja čopičev, tekstur in oblik terena.
 
 Projekt mi je omogočil spoznavanje osnov izdelave 3D-okolja v Unityju.
+
+### Demonstracija
+
+Demonstracija prikazuje preprosto 3D-pokrajino, izdelano v programu Unity 6.3 LTS. Pokrajina vsebuje hribe, doline in različne teksture, kot sta trava in kamenje.
+
+Namen demonstracije je prikazati osnovne možnosti orodja Terrain, s katerim lahko oblikujemo in spreminjamo videz površja. Mini igra oziroma premikanje igralca po pokrajini ni vključeno, saj je poudarek naloge na izdelavi in raziskovanju terena.
+
+### Navodila za uporabo
+
+1. Odprite projekt v programu Unity 6.3 LTS.
+2. Odprite glavno sceno projekta.
+3. Kliknite gumb **Play** za zagon demonstracije.
+4. Pokrajino si oglejte skozi glavno kamero.
+5. Za urejanje pokrajine ustavite predvajanje, v oknu Hierarchy izberite objekt **Terrain** in uporabite orodja za oblikovanje ali barvanje terena.
+
+### Zaslonski posnetek
+
+Spodnja slika prikazuje končni rezultat izdelane 3D-pokrajine.
+
+<img width="2880" height="1552" alt="Posnetek zaslona 2026-12-24 131438" src="https://github.com/user-attachments/assets/2cc2e0ae-a049-4fee-897a-b2fd264fc536" />
